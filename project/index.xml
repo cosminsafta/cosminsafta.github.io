@@ -5,7 +5,7 @@
     <link>https://cosminsafta.github.io/project/</link>
       <atom:link href="https://cosminsafta.github.io/project/index.xml" rel="self" type="application/rss+xml" />
     <description>Projects</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 20 Mar 2022 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://cosminsafta.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
       <title>Projects</title>
@@ -13,11 +13,58 @@
     </image>
     
     <item>
+      <title>Machine Learning Surrogates for Materials Simulations</title>
+      <link>https://cosminsafta.github.io/project/ml-materials/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/project/ml-materials/</guid>
+      <description>&lt;p&gt;Phase-field simulations of microstructure evolution and mechanistic constitutive models for the viscoplastic deformation of polycrystals are too expensive for the large domains, long time horizons, and many-query studies required for materials design under uncertainty. In collaboration with Los Alamos National Laboratory and UC Berkeley, we develop machine learning surrogates that reduce this cost: hybrid Fourier neural operator/U-Net models that advance phase-field simulations of liquid metal dealloying in time, convolution-only architectures that extrapolate in both space and time beyond the training data, and neural network and mixture-of-experts surrogate constitutive models for viscoplastic creep of HT-9 steel.&lt;/p&gt;
+&lt;p&gt;Related publications: &lt;a href=&#34;https://cosminsafta.github.io/publication/bonneville-2025/&#34;&gt;hybrid Fourier neural operator with U-Net backbone&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/bonneville-2026/&#34;&gt;spatio-temporal extrapolation with convolution-only networks&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/robbe-2026/&#34;&gt;surrogate constitutive models for HT-9 steel&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Uncertainty Quantification for Neural Network Models</title>
+      <link>https://cosminsafta.github.io/project/uq-neural-networks/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/project/uq-neural-networks/</guid>
+      <description>&lt;p&gt;Neural network models of material response and of time-evolving processes are heavily over-parameterized, which makes Bayesian uncertainty quantification with standard sampling techniques expensive and unreliable. We develop Stein variational inference schemes that exploit sparsification and condensation of physically-constrained neural networks, Langevin sampling and stochastic neural ODEs for models of time-evolving processes, uncertainty-aware graph convolutional neural networks, and sampling hypernetworks for bifidelity material response models.&lt;/p&gt;
+&lt;p&gt;Related publications: &lt;a href=&#34;https://cosminsafta.github.io/publication/padmanabha-2024/&#34;&gt;Stein variational inference with extreme sparsification&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/padmanabha-2025/&#34;&gt;concurrent, condensed Stein variational gradient descent&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/safta-2025b/&#34;&gt;Langevin sampling for models of evolving processes&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/hauth-2024/&#34;&gt;uncertainty quantification of graph convolution neural networks&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Outbreak Detection and Calibration of Epidemiological Models</title>
+      <link>https://cosminsafta.github.io/project/epidemiology/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/project/epidemiology/</guid>
+      <description>&lt;p&gt;Emergent and re-emergent outbreaks must be detected early from noisy and spatially sparse case counts, while stochastic agent-based disease models are too expensive for conventional Bayesian calibration. Building on our forecasting work for the COVID-19 epidemic, we formulate outbreak detection as the Bayesian estimation of a latent spatial infection-rate field, with a scalable variational method for its solution. In collaboration with Argonne National Laboratory, we construct random forest and Gaussian process surrogates and employ Stein variational inference to calibrate stochastic agent-based models. The inference capabilities are available in the &lt;a href=&#34;https://github.com/sandialabs/PRIME&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PRIME&lt;/a&gt; toolkit.&lt;/p&gt;
+&lt;p&gt;Related publications: &lt;a href=&#34;https://cosminsafta.github.io/publication/safta-2025/&#34;&gt;detecting outbreaks using a spatial latent field&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/bridgman-2026/&#34;&gt;a scalable variational method for the latent infection-rate field&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/robertson-2025/&#34;&gt;Bayesian calibration of a stochastic agent-based model via random forest&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/horii-2024/&#34;&gt;calibration verification for agent-based disease spread models&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/blonigan-2021/&#34;&gt;forecasting multi-wave epidemics&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/safta-2020/&#34;&gt;characterization of partially observed epidemics&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Open-Source Scientific Software</title>
+      <link>https://cosminsafta.github.io/project/software/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/project/software/</guid>
+      <description>&lt;p&gt;We develop and maintain open-source software that makes our algorithms available to the community:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/sandialabs/UQTk&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;UQTk&lt;/a&gt;: a C++/Python toolkit for uncertainty quantification, with polynomial chaos surrogates, sparse regression via Bayesian compressive sensing, global sensitivity analysis, low-rank tensor approximations, and Bayesian inference.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/sandialabs/TChem&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;TChem&lt;/a&gt;: a performance-portable toolkit for the analysis of complex kinetic mechanisms, with gas-phase and surface chemistry, canonical reactor models, and Jacobians on many-core and GPU platforms via Kokkos (&lt;a href=&#34;https://cosminsafta.github.io/publication/kim-2023/&#34;&gt;paper&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/sandialabs/CSPlib&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;CSPlib&lt;/a&gt;: a performance-portable library for computational singular perturbation analysis of ODE and DAE systems (&lt;a href=&#34;https://cosminsafta.github.io/publication/diaz-ibarra-2024/&#34;&gt;paper&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/PCLAeroParams/TChem-atm&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;TChem-atm&lt;/a&gt;: a scalable, performance-portable multiphase atmospheric chemistry solver, developed jointly with the University of Illinois Urbana-Champaign (&lt;a href=&#34;https://cosminsafta.github.io/publication/diaz-ibarra-2026/&#34;&gt;paper&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://github.com/sandialabs/PRIME&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;PRIME&lt;/a&gt;: a Bayesian inference toolkit for partially observed epidemics, with multi-wave forecasting and outbreak detection.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
       <title>Graph Neural Network Models</title>
       <link>https://cosminsafta.github.io/project/gcnn/</link>
       <pubDate>Sun, 20 Mar 2022 00:00:00 +0000</pubDate>
       <guid>https://cosminsafta.github.io/project/gcnn/</guid>
       <description>&lt;p&gt;We develop graph-based convolutional neural networks to provide efficient homogenized surrogate and full-field models for a wide class of physical problems that involve complex initial states. Graph neural networks have advantages over the more established neural network architectures that have been applied to physical problems. Specifically, we will embed spatially invariant and conserving feature representations and filters into graph architectures. This aspect will reduce the raw high-fidelity mesh inputs to more compact, low-rank manifolds since the symmetries will constrain the manifolds of features related to the chosen outputs. More broadly, our machine learning approach will be guided by expert knowledge from a multitude of more mature fields of mathematical and physical science, including signal processing and representation theory. This guided but still general learning framework should be more generalizable and more interpretable than standard approaches.&lt;/p&gt;
+&lt;p&gt;Related publications: &lt;a href=&#34;https://cosminsafta.github.io/publication/frankel-2022/&#34;&gt;mesh-based graph convolutional neural networks for materials with microstructure&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/jones-2023/&#34;&gt;deep learning and multi-level featurization of graph representations&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/patel-2024/&#34;&gt;equivariant graph convolutional neural networks&lt;/a&gt;, &lt;a href=&#34;https://cosminsafta.github.io/publication/hauth-2024/&#34;&gt;uncertainty quantification of graph convolution neural network models&lt;/a&gt;.&lt;/p&gt;
 </description>
     </item>
     
@@ -27,6 +74,8 @@
       <pubDate>Sun, 20 Mar 2022 00:00:00 +0000</pubDate>
       <guid>https://cosminsafta.github.io/project/fastmath/</guid>
       <description>&lt;p&gt;The &lt;a href=&#34;https://scidac5-fastmath.lbl.gov/home&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;FASTMath&lt;/a&gt; SciDAC Institute develops and deploys scalable mathematical algorithms and software tools for reliable simulation of complex physical phenomena and collaborates with application scientists to ensure the usefulness and applicability of FASTMath technologies. Our work focuses on the development of functional tensor network surrogates to address challenges related to sparse training data, nonlinear models, and high-dimensionality.&lt;/p&gt;
+&lt;p&gt;Recent work includes reverse-mode differentiation for arbitrary tensor network formats and functional tensor network surrogates for sensitivity analysis of high-dimensional spatio-temporal models, including the E3SM land model.&lt;/p&gt;
+&lt;p&gt;Related publication: &lt;a href=&#34;https://cosminsafta.github.io/publication/safta-2022/&#34;&gt;reverse-mode differentiation in arbitrary tensor network format&lt;/a&gt;.&lt;/p&gt;
 </description>
     </item>
     

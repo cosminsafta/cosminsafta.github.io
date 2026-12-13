@@ -5,12 +5,156 @@
     <link>https://cosminsafta.github.io/publication-type/2/</link>
       <atom:link href="https://cosminsafta.github.io/publication-type/2/index.xml" rel="self" type="application/rss+xml" />
     <description>2</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 19 Feb 2023 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://cosminsafta.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
       <title>2</title>
       <link>https://cosminsafta.github.io/publication-type/2/</link>
     </image>
+    
+    <item>
+      <title>Towards spatio-temporal extrapolation of phase-field simulations with convolution-only neural networks</title>
+      <link>https://cosminsafta.github.io/publication/bonneville-2026/</link>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/bonneville-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A scalable variational method for estimating the latent infection-rate field of an outbreak</title>
+      <link>https://cosminsafta.github.io/publication/bridgman-2026/</link>
+      <pubDate>Fri, 29 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/bridgman-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>TChem-atm (v2.0.0): scalable performance-portable multiphase atmospheric chemistry</title>
+      <link>https://cosminsafta.github.io/publication/diaz-ibarra-2026/</link>
+      <pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/diaz-ibarra-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bifidelity Karhunen-Loève Expansion Surrogate with Active Learning for Random Fields</title>
+      <link>https://cosminsafta.github.io/publication/jivani-2026/</link>
+      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/jivani-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A comparison of surrogate constitutive models for viscoplastic creep simulation of HT-9 steel</title>
+      <link>https://cosminsafta.github.io/publication/robbe-2026/</link>
+      <pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/robbe-2026/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncertainty quantification of neural network models of evolving processes via Langevin sampling</title>
+      <link>https://cosminsafta.github.io/publication/safta-2025b/</link>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/safta-2025b/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Detecting outbreaks using a spatial latent field</title>
+      <link>https://cosminsafta.github.io/publication/safta-2025/</link>
+      <pubDate>Thu, 31 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/safta-2025/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian Calibration of Stochastic Agent Based Model via Random Forest</title>
+      <link>https://cosminsafta.github.io/publication/robertson-2025/</link>
+      <pubDate>Thu, 13 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/robertson-2025/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Accelerating phase field simulations through a hybrid adaptive Fourier neural operator with U-net backbone</title>
+      <link>https://cosminsafta.github.io/publication/bonneville-2025/</link>
+      <pubDate>Mon, 13 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/bonneville-2025/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Concurrent, Condensed Stein Variational Gradient Descent For Uncertainty Quantification Of Neural Networks</title>
+      <link>https://cosminsafta.github.io/publication/padmanabha-2025/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/padmanabha-2025/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Generalized Transitional Markov Chain Monte Carlo Sampling Technique for Bayesian Inversion of Electromagnetic Data</title>
+      <link>https://cosminsafta.github.io/publication/lu-2025/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/lu-2025/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Calibration verification for stochastic agent-based disease spread models</title>
+      <link>https://cosminsafta.github.io/publication/horii-2024/</link>
+      <pubDate>Tue, 10 Dec 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/horii-2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Improving the performance of Stein variational inference through extreme sparsification of physically-constrained neural network models</title>
+      <link>https://cosminsafta.github.io/publication/padmanabha-2024/</link>
+      <pubDate>Thu, 12 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/padmanabha-2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A Novel Probabilistic Transfer Learning Strategy For Polynomial Regression</title>
+      <link>https://cosminsafta.github.io/publication/bridgman-2025/</link>
+      <pubDate>Tue, 27 Aug 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/bridgman-2025/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Equivariant graph convolutional neural networks for the representation of homogenized anisotropic microstructural mechanical response</title>
+      <link>https://cosminsafta.github.io/publication/patel-2024/</link>
+      <pubDate>Tue, 27 Aug 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/patel-2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncertainty quantification of graph convolution neural network models of evolving processes</title>
+      <link>https://cosminsafta.github.io/publication/hauth-2024/</link>
+      <pubDate>Wed, 03 Jul 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/hauth-2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A Bayesian Calibration Framework With Embedded Model Error For Model Diagnostics</title>
+      <link>https://cosminsafta.github.io/publication/hegde-2024/</link>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/hegde-2024/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>CSPlib: A performance portable parallel software toolkit for analyzing complex kinetic mechanisms</title>
+      <link>https://cosminsafta.github.io/publication/diaz-ibarra-2024/</link>
+      <pubDate>Wed, 27 Dec 2023 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/diaz-ibarra-2024/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Deep learning and multi-level featurization of graph representations of microstructural data</title>
@@ -81,6 +225,14 @@
       <link>https://cosminsafta.github.io/publication/lee-2021/</link>
       <pubDate>Thu, 24 Jun 2021 00:00:00 +0000</pubDate>
       <guid>https://cosminsafta.github.io/publication/lee-2021/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Sensitivity-Informed Bayesian Inference for Home PLC Network Models with Unknown Parameters</title>
+      <link>https://cosminsafta.github.io/publication/ching-2021/</link>
+      <pubDate>Fri, 23 Apr 2021 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/ching-2021/</guid>
       <description></description>
     </item>
     
@@ -337,6 +489,14 @@
       <link>https://cosminsafta.github.io/publication/sargsyan-2014/</link>
       <pubDate>Tue, 04 Jun 2013 00:00:00 +0000</pubDate>
       <guid>https://cosminsafta.github.io/publication/sargsyan-2014/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncertainty quantification of reaction mechanisms accounting for correlations introduced by rate rules and fitted Arrhenius parameters</title>
+      <link>https://cosminsafta.github.io/publication/prager-2013/</link>
+      <pubDate>Sat, 23 Feb 2013 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/publication/prager-2013/</guid>
       <description></description>
     </item>
     

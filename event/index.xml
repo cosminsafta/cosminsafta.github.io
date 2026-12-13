@@ -5,12 +5,156 @@
     <link>https://cosminsafta.github.io/event/</link>
       <atom:link href="https://cosminsafta.github.io/event/index.xml" rel="self" type="application/rss+xml" />
     <description>Recent &amp; Upcoming Talks</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 31 Jul 2022 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Tue, 23 Feb 2027 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://cosminsafta.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
       <title>Recent &amp; Upcoming Talks</title>
       <link>https://cosminsafta.github.io/event/</link>
     </image>
+    
+    <item>
+      <title>Multi-Fidelity Generative Measure Transport for Inferring Tabulated Material Models from Sparse Measurements</title>
+      <link>https://cosminsafta.github.io/talk/multi-fidelity-generative-measure-transport-for-inferring-tabulated-material-models-from-sparse-measurements/</link>
+      <pubDate>Tue, 23 Feb 2027 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/multi-fidelity-generative-measure-transport-for-inferring-tabulated-material-models-from-sparse-measurements/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Functional Tensor Networks for Surrogate Modeling and Sensitivity Analysis of High-Dimensional Spatio-Temporal Systems</title>
+      <link>https://cosminsafta.github.io/talk/functional-tensor-networks-for-surrogate-modeling-and-sensitivity-analysis-of-high-dimensional-spatio-temporal-systems/</link>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/functional-tensor-networks-for-surrogate-modeling-and-sensitivity-analysis-of-high-dimensional-spatio-temporal-systems/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Spatio-Temporal Extrapolation of Phase-Field Simulations with Convolution-Only Neural Networks</title>
+      <link>https://cosminsafta.github.io/talk/spatio-temporal-extrapolation-of-phase-field-simulations-with-convolution-only-neural-networks/</link>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/spatio-temporal-extrapolation-of-phase-field-simulations-with-convolution-only-neural-networks/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncertainty-aware Mixture of Experts Surrogate Models for Computational Material Science</title>
+      <link>https://cosminsafta.github.io/talk/uncertainty-aware-mixture-of-experts-surrogate-models-for-computational-material-science/</link>
+      <pubDate>Mon, 23 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/uncertainty-aware-mixture-of-experts-surrogate-models-for-computational-material-science/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Towards Long Term Extrapolation of Phase-Field Simulations with Convolution-Only Deep Neural Networks</title>
+      <link>https://cosminsafta.github.io/talk/towards-long-term-extrapolation-of-phase-field-simulations-with-convolution-only-deep-neural-networks/</link>
+      <pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/towards-long-term-extrapolation-of-phase-field-simulations-with-convolution-only-deep-neural-networks/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Neural Surrogate Constitutive Models for Viscoplastic Creep Simulation of HT-9 Steel</title>
+      <link>https://cosminsafta.github.io/talk/neural-surrogate-constitutive-models-for-viscoplastic-creep-simulation-of-ht-9-steel/</link>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/neural-surrogate-constitutive-models-for-viscoplastic-creep-simulation-of-ht-9-steel/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Stochastic Neural Models for Material Models with Uncertainty</title>
+      <link>https://cosminsafta.github.io/talk/stochastic-neural-models-for-material-models-with-uncertainty/</link>
+      <pubDate>Sun, 15 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/stochastic-neural-models-for-material-models-with-uncertainty/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Combining U-Net and Neural Operator Models for Accelerating Phase-Field Simulations</title>
+      <link>https://cosminsafta.github.io/talk/combining-u-net-and-neural-operator-models-for-accelerating-phase-field-simulations/</link>
+      <pubDate>Mon, 26 May 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/combining-u-net-and-neural-operator-models-for-accelerating-phase-field-simulations/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Stochastic Neural Ordinary Differential Equations Models of Time-Dependent Processes with Uncertainty</title>
+      <link>https://cosminsafta.github.io/talk/stochastic-neural-ordinary-differential-equations-models-of-time-dependent-processes-with-uncertainty/</link>
+      <pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/stochastic-neural-ordinary-differential-equations-models-of-time-dependent-processes-with-uncertainty/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Uncertainty Quantification of Neural Network Models via Langevin Sampling</title>
+      <link>https://cosminsafta.github.io/talk/uncertainty-quantification-of-neural-network-models-via-langevin-sampling/</link>
+      <pubDate>Sat, 01 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/uncertainty-quantification-of-neural-network-models-via-langevin-sampling/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Deep Learning Models for Accelerating Phase-Field Simulations</title>
+      <link>https://cosminsafta.github.io/talk/deep-learning-models-for-accelerating-phase-field-simulations/</link>
+      <pubDate>Wed, 23 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/deep-learning-models-for-accelerating-phase-field-simulations/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>A Bayesian Framework for Uncertainty Quantification in Dynamical Systems in the Presence of Corrupted Measurements</title>
+      <link>https://cosminsafta.github.io/talk/a-bayesian-framework-for-uncertainty-quantification-in-dynamical-systems-in-the-presence-of-corrupted-measurements/</link>
+      <pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/a-bayesian-framework-for-uncertainty-quantification-in-dynamical-systems-in-the-presence-of-corrupted-measurements/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Bayesian Framework for Forecasting Dynamical Systems in the Presence of Corrupted Data</title>
+      <link>https://cosminsafta.github.io/talk/bayesian-framework-for-forecasting-dynamical-systems-in-the-presence-of-corrupted-data/</link>
+      <pubDate>Sun, 23 Jul 2023 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/bayesian-framework-for-forecasting-dynamical-systems-in-the-presence-of-corrupted-data/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Surrogate Modeling via Functional Tensor Networks</title>
+      <link>https://cosminsafta.github.io/talk/surrogate-modeling-via-functional-tensor-networks/</link>
+      <pubDate>Mon, 12 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/surrogate-modeling-via-functional-tensor-networks/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Estimating Latent Fields in Stochastic Dynamical Systems – A Case Study of COVID-19 in New Mexico</title>
+      <link>https://cosminsafta.github.io/talk/estimating-latent-fields-in-stochastic-dynamical-systems-a-case-study-of-covid-19-in-new-mexico/</link>
+      <pubDate>Mon, 05 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/estimating-latent-fields-in-stochastic-dynamical-systems-a-case-study-of-covid-19-in-new-mexico/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Expressive Surrogate Models via Functional Tensor Networks</title>
+      <link>https://cosminsafta.github.io/talk/expressive-surrogate-models-via-functional-tensor-networks/</link>
+      <pubDate>Mon, 05 Jun 2023 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/expressive-surrogate-models-via-functional-tensor-networks/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Modeling Spatio-Temporal Processes in Climate Models via Functional Tensor Networks</title>
+      <link>https://cosminsafta.github.io/talk/modeling-spatio-temporal-processes-in-climate-models-via-functional-tensor-networks/</link>
+      <pubDate>Wed, 01 Mar 2023 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/modeling-spatio-temporal-processes-in-climate-models-via-functional-tensor-networks/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Graph Convolutional Neural Networks for Modeling Materials with Microstructure</title>
+      <link>https://cosminsafta.github.io/talk/graph-convolutional-neural-networks-for-modeling-materials-with-microstructure/</link>
+      <pubDate>Thu, 18 Aug 2022 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/talk/graph-convolutional-neural-networks-for-modeling-materials-with-microstructure/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Machine learning constitutive models of inelastic materials with microstructure</title>

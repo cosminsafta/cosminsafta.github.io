@@ -5,12 +5,71 @@
     <link>https://cosminsafta.github.io/tag/academic/</link>
       <atom:link href="https://cosminsafta.github.io/tag/academic/index.xml" rel="self" type="application/rss+xml" />
     <description>Academic</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Jun 2022 00:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 19 Jul 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://cosminsafta.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
       <title>Academic</title>
       <link>https://cosminsafta.github.io/tag/academic/</link>
     </image>
+    
+    <item>
+      <title>Organized minisymposium on &#34;Uncertainty-aware Machine Learning Surrogates for Scientific Applications&#34; at WCCM-ECCOMAS 2026</title>
+      <link>https://cosminsafta.github.io/news/2026-07-19/</link>
+      <pubDate>Sun, 19 Jul 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/news/2026-07-19/</guid>
+      <description>&lt;p&gt;Main organizer of minisymposium MS166 at the 17th World Congress on Computational Mechanics and 10th ECCOMAS Congress in Munich, Germany.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Co-organized minisymposium on &#34;Software for Uncertainty Quantification&#34; at SIAM-UQ26</title>
+      <link>https://cosminsafta.github.io/news/2026-03-25/</link>
+      <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/news/2026-03-25/</guid>
+      <description>&lt;p&gt;A two-part minisymposium organized with S. Marelli and M. Broggi in Minneapolis, MN.&lt;/p&gt;
+&lt;p&gt;Software availability has played a central role in the widespread adoption of uncertainty quantification (UQ) in both academic and industrial research. The landscape of UQ tools is vast, ranging from open-source repositories to commercial off-the-shelf solutions, and from scripting languages to graphical user interfaces. This minisymposium aims at bringing together leading innovators in the international UQ software scene. Presenters will exchange ideas, involve prospective users in the design and development process, and identify the best strategies to support the UQ community. The talks will cover a wide array of topics, including non-intrusive UQ techniques, surrogate modeling, high-performance computing (HPC) in UQ, general-purpose UQ software, UQ in digital twins and AI, and big data and dimensionality reduction techniques for UQ. Case studies and applications to real-scale industrial problems will also be featured.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Co-organized minisymposium on &#34;Machine Learning Algorithms for Material Models&#34; at SIAM-CSE25</title>
+      <link>https://cosminsafta.github.io/news/2025-03-03/</link>
+      <pubDate>Mon, 03 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/news/2025-03-03/</guid>
+      <description>&lt;p&gt;A two-part minisymposium organized with C. Bonneville and H.N. Najm in Fort Worth, TX.&lt;/p&gt;
+&lt;p&gt;Prediction of the mechanical behavior and microstructure evolution of materials in real-world scenarios can be particularly challenging due to the multiplicity of coupled physical processes mediating the materials response. These challenges motivate the development of computational frameworks capturing the coupled multi-scale physics and that relate sub-micron scale microstructural phenomena to engineering length scales observables. Such is key to quantifying structural performance uncertainty induced by microstructure variability. This minisymposium highlights recent work on computational methods and uncertainty quantification tools for microstructure and composition evolution, e.g. in phase-field models. Focus will be placed on topics in scientific ML for UQ, specifically on algorithms that tackle high-dimensional and/or computationally expensive solvers. Examples of relevant ML methods include, but are not limited to, neural operators, operator networks, transformers, and tensor methods.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Co-organized minisymposium on &#34;Computational Methods and Machine Learning Accelerated Algorithms for Phase-Field Modeling&#34; at SIAM-MS24</title>
+      <link>https://cosminsafta.github.io/news/2024-05-22/</link>
+      <pubDate>Wed, 22 May 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/news/2024-05-22/</guid>
+      <description>&lt;p&gt;A two-part minisymposium organized with H.N. Najm and L. Capolungo in Pittsburgh, PA.&lt;/p&gt;
+&lt;p&gt;Prediction of the mechanical behavior and microstructure evolution of metals due to ageing, mechanical constraints, temperature, and corrosion is particularly challenging due to the multiplicity of coupled physical processes mediating the materials response and thermodynamics stability. These challenges motivate the development of computational frameworks capturing the coupled multi-scale physics to relate sub-micron scale microstructural phenomena to engineering length scales observables. Such is key to quantifying structural performance uncertainty induced by microstructure variability. This minisymposium highlights recent work on computational methods and uncertainty quantification tools for phase field models for microstructure and composition evolution. Focus will be placed on both new multi-physics extension to phase field models with emphasis placed on numerical methods and, on the use of surrogates (e.g., machine learning based) to emulate the dynamics of the system components (e.g., constitutive models, corrosion effects) and to extend the time horizon for numerical experiments beyond what can be achieved with classical numerical discretization methods.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Co-organized minisymposium on &#34;Algorithms for Forward UQ in Climate Modeling&#34; at SIAM-UQ24</title>
+      <link>https://cosminsafta.github.io/news/2024-03-01/</link>
+      <pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/news/2024-03-01/</guid>
+      <description>&lt;p&gt;A three-part minisymposium organized with K. Sargsyan, D. Ricciuto, and I.K. Tezaur in Trieste, Italy.&lt;/p&gt;
+&lt;p&gt;Uncertainty quantification methods are facing a number of challenges when dealing with climate models. The curse of dimensionality, manifested by both the large number of input parameters and dense spatio-temporal outputs, together with the computational expense and non-linear behavior of components of climate models necessitates UQ method development to augment off-the-shelf approaches. This minisymposium highlights recent work on method development and impact of forward UQ, including uncertainty propagation, global sensitivity analysis, assessment of extreme events, and integration of machine learned parametrization into PDE-based models in the context of deployment for various components of climate modeling.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Co-organized minisymposium on &#34;Inverse UQ and Data Assimilation in Climate Modeling&#34; at SIAM-UQ24</title>
+      <link>https://cosminsafta.github.io/news/2024-02-27/</link>
+      <pubDate>Tue, 27 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/news/2024-02-27/</guid>
+      <description>&lt;p&gt;A three-part minisymposium organized with I.K. Tezaur, K. Sargsyan, and D. Ricciuto in Trieste, Italy.&lt;/p&gt;
+&lt;p&gt;Inverse modeling in the context of climate models is challenged by the large number of input parameters, high-dimensional spatio-temporal outputs, and structural errors stemming from imperfect knowledge of physics. Additional complications arise when model components are replaced with approximate, machine-learned surrogates. Assimilating observational data and model calibration should ideally embrace the challenges above to achieve reliable model predictions. This minisymposium consists of recent work on inverse UQ and data assimilation for various components of earth system modeling.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Co-organizing minisymposium on &#34;Transfer Learning and Multi-Fidelity Approaches to Alleviate Data Sparsity in Machine Learning&#34; at SIAM-MDS22</title>
@@ -46,6 +105,16 @@
       <pubDate>Thu, 01 Apr 2021 00:00:00 +0000</pubDate>
       <guid>https://cosminsafta.github.io/news/2021-04/</guid>
       <description></description>
+    </item>
+    
+    <item>
+      <title>Co-organized minisymposium on &#34;Algorithmic Approaches for Approximation, Inference, and Control: Constrained Dynamical Systems and Forecasting&#34; at SIAM-CSE21</title>
+      <link>https://cosminsafta.github.io/news/2021-03-03/</link>
+      <pubDate>Mon, 01 Mar 2021 00:00:00 +0000</pubDate>
+      <guid>https://cosminsafta.github.io/news/2021-03-03/</guid>
+      <description>&lt;p&gt;Organized with A. Gorodetsky (University of Michigan). The conference was held virtually in March 2021.&lt;/p&gt;
+&lt;p&gt;Data-driven modeling and control of complex systems have received a lot of attention over the recent years. Nevertheless, large scale data is not typically informative about all physical processes of interest when observations are gathered through nonlinear, noisy, or partially observable operators. In such situations, physically-principled priors and model structures that consider physical symmetries and constraints are crucial to infer predictive models that typically incorporate uncertainty through filtering or smoothing techniques. This minisymposium explores the latest developments and challenges in data-efficient techniques for modeling, inferring and controlling complex physical systems. The focus of this symposium is on enabling efficient reconstruction, prediction, and forecasting for constrained dynamical systems.&lt;/p&gt;
+</description>
     </item>
     
     <item>
